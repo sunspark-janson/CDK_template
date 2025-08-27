@@ -1,8 +1,44 @@
 *.js
 !jest.config.js
 *.d.ts
-node_modules
+node_modules/
 
-# CDK asset staging directory
+# CDK
 .cdk.staging
-cdk.out
+cdk.out/
+cdk.context.json
+
+# AWS
+.aws-sam/
+.env
+*.pem
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Python
+*.pyc
+__pycache__/
+venv/
+env/
+pip-log.txt
+.coverage
+.pytest_cache/
+
+# Secrets (important!)
+secrets.json
+*.key
+*.crt
+credentials
+config
